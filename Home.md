@@ -1,7 +1,34 @@
-### Final Year Mobile Application Development Project
-## Intro 
-This wiki holds accounts of the development of this application over the semester. The game GAA Air Hockey which I am developed but was designed by Andreas Fahey another student
+# Final Year Mobile Application Development Project
+## Introduction
+This wiki holds accounts of the development of this game over the college semester. The game GAA Air Hockey which I am developing but was designed by Andreas Fahey another student is an air hockey-like game but themed around GAA which is the Gaelic Athletic Association. 
 
+[GAA](https://www.gaa.ie/)
+> The Gaelic Athletic Association is an Irish international amateur sporting and cultural organisation, focused primarily on promoting indigenous Gaelic games and pastimes, which include the traditional Irish sports of hurling, camogie, Gaelic football, Gaelic handball and rounders
+
+## Game Requirments
+After being issued the game design document from the designer we were required to have 
+
+* Menu System – Splash Screen, Introduction, Preferences, Scores, Tutorials
+* Scoring System – A score/rewards system with different score values for different enemies,
+items or tasks that the player must deal with
+* Multiple Levels – Player competence and confidence in the game must be challenged with
+new levels of increasing difficulty. These should have been documented in the design phase.
+* Multiple types of obstacle/enemy. There are different levels, so each must accommodate
+different threats.
+* Sound System – Appropriate sounds and music must be incorporated. You do not need to
+compose the music. You can import a piece, but it should work with the game and needs to
+be referenced.
+
+in the game and if something from the first was missing we must meet with the design of the game to come up with a solution to implement it.  
+
+## Development & Testing Environment
+* OS: [Manjaro Linux](https://manjaro.org/download/official/kde/)
+* Kernel: 5.3.12
+* [Unity](https://unity.com/) 2019.2.6f1
+  * JDK 8
+  * Android SDK
+* [Visual Studio Code](https://code.visualstudio.com/)
+* dotnet [SDK 2.2.108](https://docs.microsoft.com/en-us/dotnet/core/install/linux-package-manager-rhel7)
 
 ## Contact Information:
 * Cathal Butler
