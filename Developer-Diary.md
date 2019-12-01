@@ -18,9 +18,22 @@ To overcome the problem I had to set an offset of 1 second before the AI push wo
 ### Week 10 - 11th November 2019
 Implemented scoring to the game so when a player scores the score script will update the canvas text. Once a player scores the puck is reset back into the middle of the pitch.
 
-Once one of the players score 5 goals the game will display an end game menu with restart functionality to allow the player to play another game.
+Once one of the players score 5 goals, the game will display an end game menu with restart functionality to allow the player to play another game.
 
 ### Week 11 - 18th November 2019
+Added main menu that the place will first land on when the game is started. 
+
+* Play -> Start a game playing against AI
+* Settings -> Allow users to change the audio level of in-game sounds
+* Quit -> Allow the user to exit the game
+
+Following the design document iv made some minor changes listed below that I have discussed with the creator Andreas and he has agreed with them. 
+
+Changelog: 
+* GAA logo at the top of the main menu scene is now .png image with no white background so it blends in with the background color.
+* Start button is changed to Play
+* Settings button that will allow the user to change the audio level of sounds in the game.
+* Buttons styles have been changed to rectangles, this may be changed again in the future. 
 
 ### Week 12 - 25th November 2019
 
