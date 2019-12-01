@@ -33,7 +33,8 @@ Changelog:
 * GAA logo at the top of the main menu scene is now .png image with no white background so it blends in with the background color.
 * Start button is changed to Play
 * Settings button that will allow the user to change the audio level of sounds in the game.
-* Buttons styles have been changed to rectangles, this may be changed again in the future. 
+* Buttons styles have been changed to rectangles, this may be changed again in the future.
+* When play is pressed a game will start instantly. Removal of the submenu in the game design after play is pressed
 
 ### Week 12 - 25th November 2019
 
