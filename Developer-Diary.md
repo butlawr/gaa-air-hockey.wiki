@@ -2,14 +2,13 @@
 ## Mobile Application Development Project
 ### Cathal Butler | G00346889
 
-### Week 5 7th October 2019
+### Week 5 - 7th October 2019
 
 
-### Week 6 14th October 2019
+### Week 6 - 14th October 2019
 
 
 ### Week 7 - 21st October 2019
-
 
 
 ### Week 8 - 28th October 2019
