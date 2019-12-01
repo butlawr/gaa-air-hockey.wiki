@@ -42,6 +42,13 @@ Once one of the players score 5 goals, the game will display an end game menu wi
 * Added background color and border to the source canvas
 
 ### Week 11 - 18th November 2019
+Script Implementations & Updates
+* UI Manager Script that handles the behavior of the in-game canvases
+  - Restart canvas now using this script.
+  - Score canvas also now using this script
+* Updated Score script for getting and setting score values.
+
+### Week 12 - 25th November 2019
 Added main menu that the place will first land on when the game is started. 
 
 * Play -> Start a game playing against AI
@@ -67,8 +74,6 @@ Changelog:
 * Settings button that will allow the user to change the audio level of sounds in the game.
 * Buttons styles have been changed to rectangles, this may be changed again in the future.
 * When play is pressed a game will start instantly. Removal of the submenu in the game design after play is pressed
-
-### Week 12 - 25th November 2019
 
 ### Week 13 - 2nd December 2019 
 
