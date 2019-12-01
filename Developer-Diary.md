@@ -3,12 +3,13 @@
 ### Cathal Butler | G00346889
 
 ### Week 5 - 7th October 2019
-
+null
 
 ### Week 6 - 14th October 2019
-
+Added player moments that allows the player to use a mouse to move the player pusher around the pitch. The script allows me to add it to one of the player team objects.
 
 ### Week 7 - 21st October 2019
+null
 
 
 ### Week 8 - 28th October 2019
@@ -17,15 +18,24 @@ Added barriers around the pitch to stop the puck going outside of it. Added a bo
 A boundary holder is also added as it needs to stop the player pusher having the effect of bouncing off the barriers as that's not how it should act in the game. This is achieved by setting the player pusher "body type" to "Kinematic." Then adding a boundary holder that stops the player pusher going out of bounds.
 
 ### Week 9 - 4th November 2019
-Implemented the AI script for the opponent player. When I first put it together and linked it to the AI pusher I had an issue were the AI pusher would lock onto the puck so every time the puck moved the AI pusher moved with it. In a real-world, that's not how the game would be played it it was air hockey. This would give an unfair advantage to the AI player making it impossible to win agent it.
+Script Implementations
 
-To overcome the problem, I had to set an offset of 1 second before the AI push would move towards the pusher. This method worked a charm and now knowing that I can do this it will help if I decide with the gamer developer to make the AI progressively harder.<br><br>
+* Implemented the AI script for the opponent player. 
+   - Note: When I first put it together and linked it to the AI pusher I had an issue were the AI pusher would lock onto the puck so every time the puck moved the AI pusher moved with it. In a real-world, that's not how the game would be played it it was air hockey. This would give an unfair advantage to the AI player making it impossible to win agent it. To overcome the problem, I had to set an offset of 1 second before the AI push would move towards the pusher. This method worked a charm and now knowing that I can do this it will help if I decide with the gamer developer to make the AI progressively harder.<br><br>
   `// Making the Ai move the distance of movement speed over the course of 1 second.`<br>
         `// This stops the AI pusher jumping stright to the puck.`<br>
         `rb.MovePosition(Vector2.MoveTowards(rb.position, targetPosition,`<br>
                                             `movementSpeed * Time.fixedDeltaTime));`<br>
+* Boundry Script, this is used when setting the playing boundary holder for the player and AI Player. This script ties in with player and AI movement scripts so they are set correctly once the game starts 
+
+
 ### Week 10 - 11th November 2019
-Implemented scoring to the game so when a player scores the score script will update the canvas text. Once a player scores the puck is reset back into the middle of the pitch.
+Script Implementations
+* Puck Script that is used to detect when a goal has been scored by the player or AI Player, this will then updated the score of for the player that scored and reset the puck into the center of the pitch.
+* Score Script that will be used with the puck script to update the scores of the players on the score canvas in-game. 
+
+UI Implementations
+* Score Canvas that allows the player to see their score during a game.
 
 Once one of the players score 5 goals, the game will display an end game menu with restart functionality to allow the player to play another game.
 
