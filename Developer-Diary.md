@@ -31,7 +31,7 @@ Script Implementations
 
 ### Week 10 - 11th November 2019
 Script Implementations
-* Puck Script that is used to detect when a goal has been scored by the player or AI Player, this will then updated the score of for the player that scored and reset the puck into the center of the pitch.
+* Puck Script that is used to detect when the player or AI Player has scored a goal, this will then updated the score of for the player that scored and reset the puck into the center of the pitch.
 * Score Script that will be used with the puck script to update the scores of the players on the score canvas in-game. 
 
 UI Implementations
@@ -76,6 +76,14 @@ Changelog:
 * When play is pressed a game will start instantly. Removal of the submenu in the game design after play is pressed
 
 ### Week 13 - 2nd December 2019 
+Script Implementations & Updates
+* Static class that allows setting of the name of the team the player picked in the main menu. This will be used to render the correct sprite for that team when the game starts.
+* Menu Manager script that is used to start a game or kill the application.
+
+UI Implementations:
+* Added a canvas that allows the user to pick a team before they enter a game.
+
+
 
 ### Week 14 - 9th December 2019
 ## Final week 
