@@ -83,6 +83,9 @@ Script Implementations & Updates
 UI Implementations:
 * Added a canvas that allows the user to pick a team before they enter a game.
 
+Audio Implementations:
+* Added main menu music. The GAA Sunday theme music which can be found [here](https://www.youtube.com/watch?v=JfhnDlxvdM8)
+
 
 
 ### Week 14 - 9th December 2019
