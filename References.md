@@ -8,3 +8,4 @@
 * https://www.youtube.com/watch?v=JfhnDlxvdM8
 * https://www.youtube.com/watch?v=BKCsH8mQ-lM
 * https://www.youtube.com/watch?v=34vXT1CrW_s
+* https://gamedev.stackexchange.com/questions/72765/change-the-sprite-of-a-object-in-unity
