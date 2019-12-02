@@ -77,8 +77,10 @@ Changelog:
 
 ### Week 13 - 2nd December 2019 
 Script Implementations & Updates
-* Static class that allows setting of the name of the team the player picked in the main menu. This will be used to render the correct sprite for that team when the game starts.
+* Static class that allows setting of team sprite the user picked in the main menu. This will be used to render the correct sprite for that team when the game starts.
 * Menu Manager script that is used to start a game or kill the application.
+* Sprite Renderer is now used to render the sprite of the team that the user picked in the main menu.
+  - This means when the game starts the player pusher will be the team they picked.
 
 UI Implementations:
 * Added a canvas that allows the user to pick a team before they enter a game.
