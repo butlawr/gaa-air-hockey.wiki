@@ -28,6 +28,8 @@ in the game and if something from the first was missing we must meet with the de
   * JDK 8
   * Android SDK
 * [Visual Studio Code](https://code.visualstudio.com/)
+* [JetBrains Rider](https://www.jetbrains.com/rider/) 2019.2.3
+Build #RD-192.7317.11, built on October 16, 2019
 * dotnet [SDK 2.2.108](https://docs.microsoft.com/en-us/dotnet/core/install/linux-package-manager-rhel7)
 
 ## Contact Information:
