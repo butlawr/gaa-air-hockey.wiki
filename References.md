@@ -7,3 +7,4 @@
 * https://forum.unity.com/threads/best-practices-folder-structure.65381/
 * https://www.youtube.com/watch?v=JfhnDlxvdM8
 * https://www.youtube.com/watch?v=BKCsH8mQ-lM
+* https://www.youtube.com/watch?v=34vXT1CrW_s
