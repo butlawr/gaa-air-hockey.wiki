@@ -9,3 +9,4 @@
 * https://www.youtube.com/watch?v=BKCsH8mQ-lM
 * https://www.youtube.com/watch?v=34vXT1CrW_s
 * https://gamedev.stackexchange.com/questions/72765/change-the-sprite-of-a-object-in-unity
+* https://answers.unity.com/questions/589808/choose-random-gameobject-from-array.html
