@@ -81,10 +81,13 @@ Script Implementations & Updates
 * Menu Manager script that is used to start a game or kill the application.
 * Sprite Renderer is now used to render the sprite of the team that the user picked in the main menu.
   - This means when the game starts the player pusher will be the team they picked.
+* A random team for the AI player is picked when a game starts.
 
 UI Implementations:
 * Added a canvas that allows the user to pick a team before they enter a game.
 * Team name that the user picked is now displayed beside their score in-game.
+* Scaling for canvases now added for pc, still needs work for mobile.
+  NOTE: I feel the in-game design will need a big change if I am able to get the game scaled well on mobile devices.
 
 Audio Implementations:
 * Added main menu music. The GAA Sunday theme music which can be found [here](https://www.youtube.com/watch?v=JfhnDlxvdM8)
