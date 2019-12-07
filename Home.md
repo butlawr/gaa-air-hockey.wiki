@@ -40,5 +40,5 @@ Build #RD-192.7317.11, built on October 16, 2019
 <br>
 
 * Andreas Fahey
-* g00346830@gmit.ie
+* G00346830@gmit.ie
 * Game Designer
