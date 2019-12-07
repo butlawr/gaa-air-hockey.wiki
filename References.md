@@ -11,3 +11,4 @@
 * https://gamedev.stackexchange.com/questions/72765/change-the-sprite-of-a-object-in-unity
 * https://answers.unity.com/questions/589808/choose-random-gameobject-from-array.html
 * https://answers.unity.com/questions/1018134/get-the-sprite-name-attached-to-source-image-of-ui.html
+* https://www.fontspace.com/category/gaelic
