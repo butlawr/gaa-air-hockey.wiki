@@ -89,6 +89,16 @@ UI Implementations:
 * Scaling for canvases now added for pc, still needs work for mobile.
   NOTE: I feel the in-game design will need a big change if I am able to get the game scaled well on mobile devices.
 
+Following the design document iv made some big changes listed below that I have discussed with the creator Andreas and he has agreed with them. As the game is mainly developed for mobile here is what has changed.
+
+Changelog:
+* Team name and score have been changed to now display on the side of the pitch that player is on.
+* Pause button has been placed in the top left cover on the game. This location suits best as it will not interfere with the players playing area nor will it interfere with the AI player.
+* Pause menu now displays buttons in the center of the screen.
+* Restart menu (once a game ends from a player scoring 5 goals) now displays in the center of the screen
+
+
+
 Audio Implementations:
 * Added main menu music. The GAA Sunday theme music which can be found [here](https://www.youtube.com/watch?v=JfhnDlxvdM8)
 
