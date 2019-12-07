@@ -6,7 +6,7 @@ This wiki holds accounts of the development of this game over the college semest
 > The Gaelic Athletic Association is an Irish international amateur sporting and cultural organisation, focused primarily on promoting indigenous Gaelic games and pastimes, which include the traditional Irish sports of hurling, camogie, Gaelic football, Gaelic handball and rounders
 
 ## Game Requirments
-After being issued the game design document from the designer we were required to have 
+After being issued the game design document from the designer we were required by the lecture to have the following
 
 * Menu System – Splash Screen, Introduction, Preferences, Scores, Tutorials
 * Scoring System – A score/rewards system with different score values for different enemies,
@@ -19,7 +19,7 @@ different threats.
 compose the music. You can import a piece, but it should work with the game and needs to
 be referenced.
 
-in the game and if something from the first was missing we must meet with the design of the game to come up with a solution to implement it.  
+in the game and if something was missing we must meet with the design of the game to come up with a solution to implement it.   
 
 ## Development & Testing Environment
 * OS: [Manjaro Linux](https://manjaro.org/download/official/kde/)
