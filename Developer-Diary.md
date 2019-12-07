@@ -96,11 +96,14 @@ Changelog:
 * Pause button has been placed in the top left cover on the game. This location suits best as it will not interfere with the players playing area nor will it interfere with the AI player.
 * Pause menu now displays buttons in the center of the screen.
 * Restart menu (once a game ends from a player scoring 5 goals) now displays in the center of the screen
+* Added Settings menu for audio in the in-game pause menu. 
 
 
 
 Audio Implementations:
 * Added main menu music. The GAA Sunday theme music which can be found [here](https://www.youtube.com/watch?v=JfhnDlxvdM8)
+* In-game settings for audio that the player can access and adjust when they pause the game.
+* Added background crowd audio to the game. Please refer to reference.
 
 
 
