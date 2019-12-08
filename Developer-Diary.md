@@ -8,9 +8,6 @@
 ### Week 6 - 14th October 2019
 Added player moments that allows the player to use a mouse to move the player pusher around the pitch. The script allows me to add it to one of the player team objects.
 
-### Week 7 - 21st October 2019
-null
-
 
 ### Week 8 - 28th October 2019
 Added barriers around the pitch to stop the puck going outside of it. Added a bounce material to all barriers so the puck will bounce off it and act as it would in a normal game of air hockey.
