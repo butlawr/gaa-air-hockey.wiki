@@ -94,6 +94,8 @@ Changelog:
 * Pause menu now displays buttons in the center of the screen.
 * Restart menu (once a game ends from a player scoring 5 goals) now displays in the center of the screen
 * Added Settings menu for audio in the in-game pause menu. 
+* Added splash screen
+* Added icon, used the puck asset provided in the assets by designer  
 
 
 
