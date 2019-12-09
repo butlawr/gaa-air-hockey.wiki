@@ -50,6 +50,7 @@ Script Implementations & Updates
 * Updated Score script for getting and setting score values.
 
 ### Week 12 - 25th November 2019
+Adapted from [this Youtube video](https://www.youtube.com/watch?v=zc8ac_qUXQY&t=) and [this one](https://www.youtube.com/watch?v=YOaYQrN1oYQ)
 Added main menu that the place will first land on when the game is started. 
 
 * Play -> Start a game playing against AI
