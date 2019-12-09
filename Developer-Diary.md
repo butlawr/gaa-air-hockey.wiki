@@ -17,14 +17,16 @@ A boundary holder is also added as it needs to stop the player pusher having the
 ### Week 9 - 4th November 2019
 Script Implementations
 
-* Implemented the AI script for the opponent player. 
-   - Note: When I first put it together and linked it to the AI pusher I had an issue were the AI pusher would lock onto the puck so every time the puck moved the AI pusher moved with it. In a real-world, that's not how the game would be played it it was air hockey. This would give an unfair advantage to the AI player making it impossible to win agent it. To overcome the problem, I had to set an offset of 1 second before the AI push would move towards the pusher. This method worked a charm and now knowing that I can do this it will help if I decide with the gamer developer to make the AI progressively harder.<br><br>
-  `// Making the Ai move the distance of movement speed over the course of 1 second.`<br>
-        `// This stops the AI pusher jumping stright to the puck.`<br>
-        `rb.MovePosition(Vector2.MoveTowards(rb.position, targetPosition,`<br>
-                                            `movementSpeed * Time.fixedDeltaTime));`<br>
-* Boundry Script, this is used when setting the playing boundary holder for the player and AI Player. This script ties in with player and AI movement scripts so they are set correctly once the game starts 
+* Implemented the AI script for the opponent player.
+Adapted from this [Youtube video](https://www.youtube.com/watch?v=67Seb_GJlpc&list=PLB6lc7nQ1n4hLTDIPJiUD6OlBSNvtp7YP&index=4)<br>
+As I have never done anything with AI before or used Unity properly to develop a game till now I was very unsure where to even start so I did what any developer would do and turn straight to google where I was immediately met with the video linked above. The video discussed and implemented the following:<br>
+   * Setting play area boundaries -> needed to stop players from going out of bounds. This is important for the AI player as it would just continue across its half of the pitch onto the player's side of the pitch when the target position was set up.<br>
+   * Setting AI Puck boundary -> this is needed to the AI script will be able to locate the puck when it is within this boundary as it is on the AI side of the field.<br>
+   * Max movement speed -> this is used to set the allowed movement speed the AI player can move towards the puck at.<br>
+   * Target position -> where the AI player can move to hit the puck which is the target within its boundaries.
+     - When the puck is within the player's play boundaries it will only move along its own x-axes. 
 
+   * AI player movement -> when all of this is put together and you run it after applying the script to the AI player object and all the needed fields it works like charm but with just once issue, the AI player locks onto the puck the moment it moves marking it impossible to win agents. This is overcome making the AI move the distance of movement speed over the course of 1 second.
 
 ### Week 10 - 11th November 2019
 Script Implementations
