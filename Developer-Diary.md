@@ -94,6 +94,7 @@ UI Implementations:
 Following the design document iv made some big changes listed below that I have discussed with the creator Andreas and he has agreed with them. As the game is mainly developed for mobile here is what has changed.
 
 Changelog:
+* Game is now just scaled for mobile devices in portrait mode only. 
 * Team name and score have been changed to now display on the side of the pitch that player is on.
 * Pause button has been placed in the top left cover on the game. This location suits best as it will not interfere with the players playing area nor will it interfere with the AI player.
 * Pause menu now displays buttons in the center of the screen.
