@@ -2,14 +2,14 @@
 ## Mobile Application Development Project
 ### Cathal Butler | G00346889
 
-### Week 5 - 7th October 2019
+## Week 5 - 7th October 2019
 
 
-### Week 6 - 14th October 2019
+## Week 6 - 14th October 2019
 Added player moments that allows the player to use a mouse to move the player pusher around the pitch. The script allows me to add it to one of the player team objects.
 
 
-### Week 8 - 28th October 2019
+## Week 8 - 28th October 2019
 Added barriers around the pitch to stop the puck going outside of it. Added a bounce material to all barriers so the puck will bounce off it and act as it would in a normal game of air hockey.
 
 A boundary holder is also added as it needs to stop the player pusher having the effect of bouncing off the barriers as that's not how it should act in the game. This is achieved by setting the player pusher "body type" to "Kinematic." Then adding a boundary holder that stops the player pusher going out of bounds.
@@ -42,14 +42,14 @@ Once one of the players score 5 goals, the game will display an end game menu wi
 
 * Added background color and border to the source canvas
 
-### Week 11 - 18th November 2019
+## Week 11 - 18th November 2019
 Script Implementations & Updates
 * UI Manager Script that handles the behavior of the in-game canvases
   - Restart canvas now using this script.
   - Score canvas also now using this script
 * Updated Score script for getting and setting score values.
 
-### Week 12 - 25th November 2019
+## Week 12 - 25th November 2019
 Adapted from [this Youtube video](https://www.youtube.com/watch?v=zc8ac_qUXQY&t=) and [this one](https://www.youtube.com/watch?v=YOaYQrN1oYQ)
 Added main menu that the place will first land on when the game is started. 
 
@@ -77,7 +77,7 @@ Changelog:
 * Buttons styles have been changed to rectangles, this may be changed again in the future.
 * When play is pressed a game will start instantly. Removal of the submenu in the game design after play is pressed
 
-### Week 13 - 2nd December 2019 
+## Week 13 - 2nd December 2019 
 Script Implementations & Updates
 * Static class that allows setting of team sprite the user picked in the main menu. This will be used to render the correct sprite for that team when the game starts.
 * Menu Manager script that is used to start a game or kill the application.
@@ -112,7 +112,7 @@ Audio Implementations:
 
 
 
-### Week 14 - 9th December 2019
+## Week 14 - 9th December 2019
 ## Final week 
 
 
