@@ -31,6 +31,8 @@ As I have never done anything with AI before or used Unity properly to develop a
 ### Week 10 - 11th November 2019
 Script Implementations
 * Puck Script that is used to detect when the player or AI Player has scored a goal, this will then updated the score of for the player that scored and reset the puck into the center of the pitch.
+  - When an OnTriggerEvent is detected it means that a goal has been scored by either the player or AI player, when this happens the scores are updated inside the score script and then the puck is reset to a starting position.
+ 
 * Score Script that will be used with the puck script to update the scores of the players on the score canvas in-game. 
 
 UI Implementations
