@@ -2,7 +2,18 @@
 ## Mobile Application Development Project
 ### Cathal Butler | G00346889
 
-## Week 5 - 7th October 2019
+## Introduction
+This document reports the development of the Game Air GAA that was designed by another student but developed by me. It includes a timeline of weeks over the semester of 4th year. Under each week the content is broken down into:<br>
+ * Script
+ * UI
+ * Audio
+ * Updates
+ * Changelogs<br>
+
+Please note where you see changelogs they are logs of things that have changed in the game design document issued in the beginning. All changes were reviewed with the designer and signed off on.  
+
+## Week 7 - 7th October 2019
+This week I met with the designer to have them talk me through the game as I was unsure of some of the elements of the game. We spoke about what platform the game will be developed for and decided that the game would suit mobile devices bet. 
 
 
 ## Week 6 - 14th October 2019
@@ -26,7 +37,7 @@ As I have never done anything with AI before or used Unity properly to develop a
    * Target position -> where the AI player can move to hit the puck which is the target within its boundaries.
      - When the puck is within the player's play boundaries it will only move along its own x-axes. 
 
-   * AI player movement -> when all of this is put together and you run it after applying the script to the AI player object and all the needed fields it works like charm but with just once issue, the AI player locks onto the puck the moment it moves marking it impossible to win agents. This is overcome making the AI move the distance of movement speed over the course of 1 second.
+   * AI player movement -> when all of this is put together and you run it after applying the script to the AI player object and all the needed fields it works like a charm but with just once issue, the AI player locks onto the puck the moment it moves marking it impossible to win agents. This is overcome making the AI move the distance of movement speed over the course of 1 second.
 
 ### Week 10 - 11th November 2019
 Script Implementations
@@ -104,16 +115,13 @@ Changelog:
 * Added icon, used the puck asset provided in the assets by designer  
 
 
-
 Audio Implementations:
 * Added main menu music. The GAA Sunday theme music which can be found [here](https://www.youtube.com/watch?v=JfhnDlxvdM8)
 * In-game settings for audio that the player can access and adjust when they pause the game.
 * Added background crowd audio to the game. This can be found [here](https://www.mediafire.com/file/8ep19h3o6s8z28n/soccer_stadium_crowd_reaction_SoundEffectsFactory.wav/file).
 
 
-
-## Week 14 - 9th December 2019
-## Final week 
-
+## Final Conclusion
+After completing the game for my designer I was very happy with the final product. I felt I met all the requirements in the game design and added some nice changes to make the experience and UI of the game better. Meeting with the designer Andreas to discuss changes and issues I had was an easy process as he was always interested to see the progress on the game. I found he was very open to a lot of the changes made in the game and didn't hold me back on suggestions I made to make the game look and feel better.     
 
 
