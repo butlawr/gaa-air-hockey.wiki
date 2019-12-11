@@ -12,6 +12,8 @@ This document reports the development of the Game Air GAA that was designed by a
 
 Please note where you see changelogs they are logs of things that have changed in the game design document issued in the beginning. All changes were reviewed with the designer and signed off on.  
 
+All other references can be found on the references page of this wiki.
+
 ## Week 7 - 7th October 2019
 This week I met with the designer to have them talk me through the game as I was unsure of some of the elements of the game. We spoke about what platform the game will be developed for and decided that the game would suit mobile devices bet. 
 
