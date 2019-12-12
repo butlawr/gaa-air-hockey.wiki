@@ -115,6 +115,7 @@ Changelog:
 * Added Settings menu for audio in the in-game pause menu. 
 * Added splash screen
 * Added icon, used the puck asset provided in the assets by designer  
+* Added a reset puck button in-game
 
 
 Audio Implementations:
